@@ -1,0 +1,11 @@
+C:\Users\sachi\Desktop\Fonix AI RUST\src-tauri\target\debug\build\siphasher/3d28a61db1a082d5\out\siphasher-3d28a61db1a082d5.d: C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\lib.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\common.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\sip.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\sip128.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\../README.md
+
+C:\Users\sachi\Desktop\Fonix AI RUST\src-tauri\target\debug\build\siphasher/3d28a61db1a082d5\out\libsiphasher-3d28a61db1a082d5.rlib: C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\lib.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\common.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\sip.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\sip128.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\../README.md
+
+C:\Users\sachi\Desktop\Fonix AI RUST\src-tauri\target\debug\build\siphasher/3d28a61db1a082d5\out\libsiphasher-3d28a61db1a082d5.rmeta: C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\lib.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\common.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\sip.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\sip128.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\../README.md
+
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\lib.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\common.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\sip.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\sip128.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\siphasher-1.0.5\src\../README.md:

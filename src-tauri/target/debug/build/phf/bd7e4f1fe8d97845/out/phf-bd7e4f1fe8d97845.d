@@ -1,0 +1,11 @@
+C:\Users\sachi\Desktop\Fonix AI RUST\src-tauri\target\debug\build\phf/bd7e4f1fe8d97845\out\phf-bd7e4f1fe8d97845.d: C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs
+
+C:\Users\sachi\Desktop\Fonix AI RUST\src-tauri\target\debug\build\phf/bd7e4f1fe8d97845\out\libphf-bd7e4f1fe8d97845.rlib: C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs
+
+C:\Users\sachi\Desktop\Fonix AI RUST\src-tauri\target\debug\build\phf/bd7e4f1fe8d97845\out\libphf-bd7e4f1fe8d97845.rmeta: C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs
+
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs:

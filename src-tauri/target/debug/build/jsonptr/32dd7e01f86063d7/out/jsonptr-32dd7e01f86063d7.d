@@ -1,0 +1,17 @@
+C:\Users\sachi\Desktop\Fonix AI RUST\src-tauri\target\debug\build\jsonptr/32dd7e01f86063d7\out\jsonptr-32dd7e01f86063d7.d: C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\lib.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\assign.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\delete.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\resolve.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\diagnostic.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\pointer.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\pointer\slice.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\token.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\index.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\component.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\../README.md
+
+C:\Users\sachi\Desktop\Fonix AI RUST\src-tauri\target\debug\build\jsonptr/32dd7e01f86063d7\out\libjsonptr-32dd7e01f86063d7.rmeta: C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\lib.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\assign.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\delete.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\resolve.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\diagnostic.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\pointer.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\pointer\slice.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\token.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\index.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\component.rs C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\../README.md
+
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\lib.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\assign.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\delete.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\resolve.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\diagnostic.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\pointer.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\pointer\slice.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\token.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\index.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\component.rs:
+C:\Users\sachi\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\jsonptr-0.8.2\src\../README.md:
+
+# env-dep:CARGO_PKG_VERSION=0.8.2

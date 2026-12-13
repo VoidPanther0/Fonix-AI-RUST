@@ -1,0 +1,42 @@
+[package]
+name = "fonix-jarvis"
+version = "0.1.0"
+description = "Fonix J.A.R.V.I.S. - Tauri + Rust desktop assistant"
+edition = "2021"
+
+[lib]
+name = "fonix_jarvis_lib"
+# Desktop-only build. `cdylib`/`staticlib` are only needed for mobile targets and
+# make the GNU Windows linker overflow ("export ordinal too large").
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = "0.4"
+dotenvy = "0.15"
+meval = "0.2"
+sysinfo = "0.33"
+ureq = { version = "2", features = ["json"] }
+url = "2"
+urlencoding = "2"
+rand = "0.8"
+sha2 = "0.10"
+base64 = "0.22"
+
+[target."cfg(any(target_os = \"macos\", windows, target_os = \"linux\"))".dependencies]
+tauri-plugin-deep-link = "2"
+tauri-plugin-single-instance = { version = "2", features = ["deep-link"] }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.dev]
+opt-level = 0

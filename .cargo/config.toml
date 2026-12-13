@@ -1,0 +1,7 @@
+# Windows + GNU toolchain workaround:
+# windres cannot handle build paths that contain spaces ("Fonix AI RUST").
+# Keeping Cargo artifacts in a space-free directory makes Tauri builds work
+# from the original project folder. Remove this file if you move the project
+# to a path without spaces or switch to the MSVC toolchain.
+[build]
+target-dir = "C:/Users/sachi/AppData/Local/Temp/fonix-jarvis-target"
